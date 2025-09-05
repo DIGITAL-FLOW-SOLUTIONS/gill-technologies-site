@@ -4,7 +4,7 @@ import "./index.css";
 import { Router } from "wouter";
 
 createRoot(document.getElementById("root")!).render(
-  <Router base="/gill-technologies">
+  <Router base="/gill-technologies-site">
     <App />
   </Router>
 );

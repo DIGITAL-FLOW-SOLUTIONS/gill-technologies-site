@@ -4,7 +4,7 @@ import path from "path";
 import runtimeErrorOverlay from "@replit/vite-plugin-runtime-error-modal";
 
 export default defineConfig({
-  base: "/gill-technologies/", // For GitHub Pages subpath
+  base: "/gill-technologies-site/", // For GitHub Pages subpath
   plugins: [
     react(),
     runtimeErrorOverlay(),
